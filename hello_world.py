@@ -1,1 +1,2 @@
-print("Hello World ! ")
+text = input("Enter your text: ")
+print(text)
